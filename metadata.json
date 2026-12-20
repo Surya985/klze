@@ -1,0 +1,6 @@
+{
+  "name": "KL-Series V6 Acoustic Simulator",
+  "description": "Interactive Mazda KL-DE/KL-ZE 2.5L 60-degree V6 engine simulator with real-time crank-angle exhaust synthesis, VRIS intake modeling, unequal downpipe routing, and tachometer controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
